@@ -1,0 +1,28 @@
+path = "/home/albert/.espressif"
+esp_idf_json_path = "/home/albert/.espressif/tools"
+tool_download_folder_name = "/home/albert/.espressif/dist"
+tool_install_folder_name = "/home/albert/.espressif/tools"
+target = ["all"]
+idf_versions = ["v5.5.4"]
+tools_json_file = "tools/tools.json"
+config_file_save_path = "/home/albert/IdeaProjects/old-macdonald/Writerside/dev/eim_config.toml"
+non_interactive = true
+wizard_all_questions = false
+mirror = "https://dl.espressif.com/github_assets"
+idf_mirror = "https://github.com"
+pypi_mirror = "https://pypi.org/simple"
+recurse_submodules = true
+install_all_prerequisites = false
+idf_features = ["ide"]
+skip_prerequisites_check = false
+cleanup = false
+python_env_folder_name = "python"
+activation_script_path_override = "/home/albert/.espressif/tools"
+python_version_override = "python313"
+create_bat_activation_script = false
+
+[idf_features_per_version]
+"v5.5.4" = ["core", "ide", "gdbgui"]
+
+[idf_tools_per_version]
+"v5.5.4" = ["xtensa-esp-elf-gdb", "riscv32-esp-elf-gdb", "xtensa-esp-elf", "esp-clang", "esp-clang-libs", "riscv32-esp-elf", "esp32ulp-elf", "openocd-esp32", "ninja", "esp-rom-elfs", "cmake"]
