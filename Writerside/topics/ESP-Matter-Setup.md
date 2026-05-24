@@ -44,11 +44,11 @@ get_idf
 
 ## Step 4: Create get_matter Alias
 
-The script `~/esp/esp-matter/export.sh` configures the environment. Create an alias for executing it by adding the
+The script `~/esp/esp-matter-1.4/export.sh` configures the environment. Create an alias for executing it by adding the
 following line to `~/.bashrc` file:
 
 ```Bash
-alias get_matter='. $HOME/esp/esp-matter/export.sh'
+alias get_matter='. $HOME/esp/esp-matter-1.4/export.sh'
 ```
 
 ## Step 5: Refresh Configuration

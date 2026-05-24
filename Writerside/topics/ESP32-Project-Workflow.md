@@ -132,6 +132,18 @@ idf.py build
 Connect the ESP32 board to the computer and check under which serial port the board is visible. Serial ports have the
 following naming patterns: `/dev/tty`.
 
+```bash
+ls /dev/tty*
+```
+
+The logged-in user needs read/write access to the USB serial port, and on most Linux distributions this is done by adding the user to the dialout group.
+
+```bash
+sudo usermod -aG dialout "$USER"
+```
+
+Re-login afterwards.
+
 ## Step 9: Flash Project to Target
 
 ```Bash
