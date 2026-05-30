@@ -28,8 +28,8 @@ It includes esp-matter SDK and tools (e.g., CHIP-tool, CHIP-cert, ZAP).
 
 ```Bash
 cd ~/esp/
-git clone -b release/v1.4 --recursive https://github.com/espressif/esp-matter.git esp-matter-1.4
-cd esp-matter-1.4
+git clone -b release/v1.4 --recursive https://github.com/espressif/esp-matter.git esp-matter-1.4.2
+cd esp-matter-1.4.2
 git checkout 30af618a6e962623a0098ad6a33b468f33dc49c7
 ```
 
@@ -37,7 +37,7 @@ git checkout 30af618a6e962623a0098ad6a33b468f33dc49c7
 
 ```Bash
 get_idf
-~/esp/esp-matter-1.4/install.sh
+~/esp/esp-matter-1.4.2/install.sh
 ```
 
 ![Bootstrapping ESP-Matter](image14.png){ thumbnail="true" width="500" }
